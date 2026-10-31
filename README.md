@@ -226,7 +226,7 @@ dotnet test
 
 ## 15. Contributors
 
-- **Technical Lead & Architect**: Salma H.
+- **Technical Lead & Architect**: all the team;
 - **Development Team**: Home Emergency Project contributors.
 
 ---
